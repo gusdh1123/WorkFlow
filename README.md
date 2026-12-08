@@ -224,7 +224,7 @@ department · users · tasks · attachments · audit_logs · refresh_tokens · f
 ## 📷 시연 이미지
 
 <details>
-<summary><b>Login<b></summary>
+<summary><b>Login</b>b></summary>
 
 <img width="1121" height="720" alt="Login" src="https://github.com/user-attachments/assets/d6787074-980c-4925-8645-d554256935a9" />
 
